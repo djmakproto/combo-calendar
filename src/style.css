@@ -1,0 +1,23 @@
+body {
+	background-color: #888888;
+}
+
+h1 {
+	color: #ff8888;
+}
+
+h2 {
+	color: #88ff88;
+}
+
+p {
+	color: #2222ff;
+}
+
+#testParagraph {
+	border: #ffffff 5px dashed
+}
+
+#testHeader {
+	border: #cccccc 3px solid
+}
