@@ -1,23 +1,51 @@
 body {
-	background-color: #888888;
+    background-color: #888888;
 }
 
 h1 {
-	color: #ff8888;
+    color: #ff8888;
 }
 
 h2 {
-	color: #88ff88;
+    color: #88ff88;
 }
 
 p {
-	color: #2222ff;
+    color: #2222ff;
 }
 
 #testParagraph {
-	border: #ffffff 5px dashed
+    border: #ffffff 5px dashed;
 }
 
 #testHeader {
-	border: #cccccc 3px solid
+    border: #cccccc 3px solid;
+}
+
+div {
+    border: #000000 1px solid;
+}
+
+#calendarDiv {
+    display: table;
+    padding: 5px;
+    background: #ff0000;
+}
+
+.calendar {
+    display: table-cell;
+    padding: 10px;
+    color: #ffffff;
+}
+
+.calendar.solar{
+    vertical-align: left;
+}
+
+.calendar.lunar{
+    vertical-align: center;
+}
+
+.calendar.intl{
+    vertical-align: right;
 }
